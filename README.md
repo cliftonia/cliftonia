@@ -1,6 +1,6 @@
 ## Hi, I'm Clifton 👋
 
-Senior iOS Engineer at Entain.
+Senior iOS Engineer.
 
 I care about architecture that big teams can share: modular Swift packages, strict concurrency,
 closure-based dependency injection, and tests that earn their keep.
